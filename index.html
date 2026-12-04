@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stories of Success | Alee Douglass</title>
-  <meta name="description" content="Stories of Success by Alee Douglass, featuring real client wins and thoughtful real estate strategy." />
+  <title>An Unexpected Hurdle. A Workable Solution. | Stories of Success | Alee Douglass</title>
+  <meta name="description" content="How negotiation helped first-time home buyers resolve an unexpected insurance requirement for a complete home rewire and close with only about a one-week delay." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -33,19 +33,9 @@
       line-height:1.55;
     }
 
-    a{
-      color:var(--navy);
-      text-decoration-thickness:2px;
-      text-underline-offset:3px;
-    }
-
+    a{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:3px}
     a:hover{opacity:.9}
-
-    .wrap{
-      max-width:var(--max);
-      margin:0 auto;
-      padding:0 18px;
-    }
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
 
     .topbar{
       background:linear-gradient(180deg, var(--navy), var(--navy-2));
@@ -58,39 +48,13 @@
       backdrop-filter:saturate(1.2) blur(6px);
     }
 
-    .topbar .row{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:12px;
-    }
-
+    .topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
     .brand{display:flex;flex-direction:column;letter-spacing:.2px}
-
-    .brand .kicker{
-      font-size:12px;
-      text-transform:uppercase;
-      opacity:.85;
-      letter-spacing:.16em;
-    }
-
-    .brand .name{
-      font-family:"Playfair Display", Georgia, serif;
-      font-size:20px;
-      font-weight:600;
-      margin-top:2px;
-    }
-
+    .brand .kicker{font-size:12px;text-transform:uppercase;opacity:.85;letter-spacing:.16em}
+    .brand .name{font-family:"Playfair Display", Georgia, serif;font-size:20px;font-weight:600;margin-top:2px}
     .nav{display:flex;align-items:center;gap:16px;font-size:13px}
     .nav a{color:#fff;text-decoration:none;font-weight:500}
     .nav-dropdown{position:relative;display:inline-block}
-
-    .nav-dropdown-trigger{
-      display:inline-flex;
-      align-items:center;
-      gap:6px;
-      cursor:pointer;
-    }
 
     .nav-dropdown-menu{
       display:none;
@@ -125,22 +89,26 @@
       border-radius:var(--radius);
       overflow:hidden;
       box-shadow:var(--shadow);
+      background:#fff;
+      border:1px solid rgba(1,42,91,.12);
+    }
+
+    .hero-grid{display:grid;grid-template-columns:1fr 1.25fr;min-height:360px}
+
+    .hero-left{
       background:linear-gradient(180deg, var(--navy), var(--navy-2));
       color:#fff;
-      border:1px solid rgba(1,42,91,.12);
-      padding:42px 30px;
+      padding:34px 28px;
       position:relative;
     }
 
-    .hero:before{
+    .hero-left:before{
       content:"";
       position:absolute;
       inset:0;
       background:radial-gradient(900px 420px at 10% 10%, rgba(200,183,106,.22), transparent 60%);
       pointer-events:none;
     }
-
-    .hero-content{position:relative;z-index:1;max-width:720px}
 
     .hero-tag{
       display:inline-flex;
@@ -150,6 +118,8 @@
       text-transform:uppercase;
       letter-spacing:.14em;
       opacity:.9;
+      position:relative;
+      z-index:1;
     }
 
     .dot{width:8px;height:8px;border-radius:999px;background:var(--gold);display:inline-block}
@@ -157,75 +127,62 @@
     h1{
       font-family:"Playfair Display", Georgia, serif;
       font-weight:600;
-      font-size:42px;
+      font-size:40px;
       line-height:1.05;
       margin:14px 0 12px;
+      position:relative;
+      z-index:1;
     }
 
-    .sub{font-size:16px;opacity:.92;max-width:58ch}
-    main{padding:22px 0 44px}
+    .sub{font-size:15.5px;opacity:.92;max-width:38ch;position:relative;z-index:1}
 
-    .story-grid{
-      display:grid;
-      grid-template-columns:repeat(2, minmax(0, 1fr));
-      gap:18px;
-    }
-
-    .story-card{
-      background:#fff;
-      border:1px solid rgba(1,42,91,.12);
-      border-radius:var(--radius);
-      box-shadow:0 10px 28px rgba(0,0,0,.06);
-      overflow:hidden;
-    }
-
-    .story-card img{
-      width:100%;
-      height:220px;
-      object-fit:cover;
-      display:block;
-      background:#0b1220;
-    }
-
-    .story-card-content{padding:22px}
-
-    .meta{
+    .hero-cta{
+      margin-top:18px;
       display:flex;
-      gap:10px;
+      gap:12px;
       flex-wrap:wrap;
       align-items:center;
-      color:var(--muted);
-      font-size:13px;
-      margin-bottom:10px;
+      position:relative;
+      z-index:1;
     }
-
-    .pill{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      border:1px solid rgba(1,42,91,.18);
-      padding:6px 10px;
-      border-radius:999px;
-      background:rgba(1,42,91,.04);
-    }
-
-    h2{font-family:"Playfair Display", Georgia, serif;font-size:26px;margin:10px 0}
-    p{margin:10px 0}
 
     .btn{
       display:inline-flex;
       align-items:center;
       justify-content:center;
       gap:10px;
-      margin-top:8px;
-      padding:11px 14px;
+      padding:12px 14px;
       border-radius:999px;
       font-weight:600;
-      border:1px solid rgba(1,42,91,.18);
-      background:rgba(1,42,91,.04);
-      color:var(--navy);
+      border:1px solid rgba(255,255,255,.22);
+      background:rgba(255,255,255,.10);
+      color:#fff;
       text-decoration:none;
     }
+
+    .btn:hover{background:rgba(255,255,255,.16)}
+    .btn.secondary{border-color:rgba(200,183,106,.55);color:#fff}
+    .hero-right{background:#0b1220;position:relative}
+
+    .hero-right img{
+      width:100%;
+      height:100%;
+      min-height:360px;
+      object-fit:cover;
+      display:block;
+      filter:saturate(1.02) contrast(1.02);
+    }
+
+    main{padding:22px 0 44px}
+    .card{background:#fff;border:1px solid rgba(1,42,91,.12);border-radius:var(--radius);box-shadow:0 10px 28px rgba(0,0,0,.06)}
+    .article{padding:28px}
+
+    .meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:13px;margin-bottom:10px}
+    .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(1,42,91,.18);padding:6px 10px;border-radius:999px;background:rgba(1,42,91,.04)}
+    h2{font-family:"Playfair Display", Georgia, serif;font-size:26px;margin:22px 0 10px}
+    p{margin:10px 0}
+    .lead{font-size:17px;color:#1a2233}
+    .rule{height:1px;background:var(--line);margin:22px 0}
 
     footer{
       margin-top:18px;
@@ -238,15 +195,22 @@
       border-top:1px solid rgba(1,42,91,.12);
       color:var(--muted);
       font-size:13px;
-      background:#fff;
     }
 
     .fineprint{opacity:.85;max-width:70ch}
 
     @media (max-width:860px){
-      .story-grid{grid-template-columns:1fr}
+      .hero-grid{grid-template-columns:1fr}
+      .hero-right img{min-height:260px;max-height:420px}
       h1{font-size:34px}
       .nav{display:none}
+    }
+
+    @media (max-width:520px){
+      .hero-left{padding:30px 24px}
+      .article{padding:22px}
+      h1{font-size:32px}
+      h2{font-size:24px}
     }
   </style>
 </head>
@@ -261,13 +225,13 @@
         </div>
 
         <nav class="nav" aria-label="Stories navigation">
-          <a href="./">Home</a>
+          <a href="../">Home</a>
           <div class="nav-dropdown">
-            <a class="nav-dropdown-trigger" href="./">Stories of Success ▾</a>
+            <a href="../">Stories of Success ▾</a>
             <div class="nav-dropdown-menu">
-              <a href="november-2025/">November 2025: A Sweet Start to Homeownership</a>
-              <a href="june-2026/">June 2026: The Power of Preparation and Timing</a>
-              <a href="jan-2027/">January 2027: An Unexpected Hurdle. A Workable Solution.</a>
+              <a href="../november-2025/">November 2025: A Sweet Start to Homeownership</a>
+              <a href="../june-2026/">June 2026: The Power of Preparation and Timing</a>
+              <a href="../jan-2027/">January 2027: An Unexpected Hurdle. A Workable Solution.</a>
             </div>
           </div>
         </nav>
@@ -276,73 +240,114 @@
   </header>
 
   <section class="wrap">
-    <div class="hero">
-      <div class="hero-content">
-        <div class="hero-tag"><span class="dot"></span> Client Wins</div>
-        <h1>Stories of Success</h1>
-        <p class="sub">
-          Real client stories showing how preparation, strategy, negotiation, and market expertise can shape better real estate outcomes.
-        </p>
+    <div class="hero" role="banner">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-tag"><span class="dot"></span> Buyer Story</div>
+          <h1>An Unexpected Hurdle. A Workable Solution.</h1>
+          <p class="sub">How negotiation helped first-time buyers navigate an unexpected insurance requirement and complete their purchase with only about a one-week delay.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#story">Read the full story</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <img src="assets/jan-2027-story.webp" alt="Thoughtfully styled living room with an orange accent chair, gold cabinet, and greenery." />
+        </div>
       </div>
     </div>
   </section>
 
-  <main class="wrap">
-    <div class="story-grid">
-      <article class="story-card">
-        <img src="november-2025/assets/success-story-photo.jpg" alt="Home photo with buyers standing in front." />
-        <div class="story-card-content">
-          <div class="meta">
-            <span class="pill"><span class="dot"></span> November 2025</span>
-            <span class="pill">Buyer Story</span>
-          </div>
-          <h2>A Sweet Start to Homeownership</h2>
-          <p>
-            A smart negotiation turned major inspection concerns into brand-new systems and day-one equity for the buyers.
-          </p>
-          <a class="btn" href="november-2025/">Read the story</a>
+  <main class="wrap" id="story">
+    <div class="card">
+      <article class="article">
+        <div class="meta">
+          <span class="pill"><span class="dot"></span> January 2027 • Buyer Story</span>
+          <span class="pill">First-time home buyers</span>
         </div>
+
+        <p class="lead">
+          My clients were first-time home buyers working toward the purchase of their first home when an unexpected insurance requirement complicated their plans.
+        </p>
+
+        <p>
+          The inspection identified single-strand aluminum wiring. It had already been remediated with AlumiConn connectors at the electrical panel and junction boxes, so we initially believed the existing remediation would allow us to move forward.
+        </p>
+
+        <p>
+          However, the insurance companies would not accept the wiring, even with that remediation. To obtain the coverage needed to close, the home would need a complete rewire. Insurance companies have ever-changing policies, and requirements can vary month to month and year to year. So even though the seller had insurance with no issue, the buyers weren’t able to obtain insurance. While I was surprised, I was not shocked to hear of this sweeping requirement change.
+        </p>
+
+        <p>
+          For buyers navigating their first purchase, this was a significant complication. Before they could get their keys, we needed to negotiate a solution for completing and paying for the work.
+        </p>
+
+        <div class="rule"></div>
+
+        <h2>Finding a workable solution</h2>
+
+        <p>
+          We needed to work through who would arrange the rewiring, how it would be paid for, and what it would mean for our closing date.
+        </p>
+
+        <p>
+          During the original contract negotiations, we had secured a seller credit for my buyers. With this new requirement, we revisited that agreement and negotiated for the seller to have the home rewired before closing.
+        </p>
+
+        <p>
+          The solution involved contributions from both sides. My buyers gave up the previously negotiated credit, putting that value toward a portion of resolving the wiring issue, and the seller took the remaining financial burden and responsibility for completing and paying for the work prior to closing.
+        </p>
+
+        <p>
+          It required flexibility, another round of negotiation, and a shared commitment to getting the transaction to closing.
+        </p>
+
+        <div class="rule"></div>
+
+        <h2>A successful closing, with a short delay</h2>
+
+        <p>
+          The home was rewired before closing, satisfying the insurance requirement and allowing the purchase to move forward.
+        </p>
+
+        <p>
+          Despite the scope of the work, closing shifted by only about one week. My buyers were able to complete their purchase with the electrical work already handled.
+        </p>
+
+        <div class="rule"></div>
+
+        <h2>The work between contract and closing</h2>
+
+        <p>
+          An accepted offer is an important milestone, but there are still details, and sometimes unexpected obstacles, to work through before closing.
+        </p>
+
+        <p>
+          In this case, an issue we initially believed had been addressed became a much larger requirement. Finding a workable solution meant revisiting negotiated terms, understanding what each side could contribute, and keeping my buyers’ goal in focus.
+        </p>
+
+        <p>
+          That is an important part of my role: helping clients understand their options and navigate the decisions that stand between an accepted offer and a completed move.
+        </p>
+
+        <p>
+          Every home purchase has its own moving pieces, and quite honestly, putting those pieces together is one of my favorite parts of the job. I love finding creative solutions, working through a challenge, and helping my clients move forward with confidence, especially when it means handing them the keys to their very first home.
+        </p>
+
+        <p>
+          If you’re thinking about making a move, I’d love to help you put the pieces together, too!
+        </p>
       </article>
 
-      <article class="story-card">
-        <img src="june-2026/assets/alturadrone1.jpeg" alt="Luxury condominium residence at Altura Bayshore." />
-        <div class="story-card-content">
-          <div class="meta">
-            <span class="pill"><span class="dot"></span> June 2026</span>
-            <span class="pill">Seller Story</span>
-          </div>
-          <h2>The Power of Preparation and Timing</h2>
-          <p>
-            Strategic positioning, early exposure, and skilled negotiation helped secure a sale before the residence ever hit the MLS.
-          </p>
-          <a class="btn" href="june-2026/">Read the story</a>
+      <footer>
+        <div>
+          <strong>Alee Douglass</strong> • Broker Associate
         </div>
-      </article>
-
-      <article class="story-card">
-        <img src="jan-2027/assets/jan-2027-story.webp" alt="Thoughtfully styled living room with an orange accent chair, gold cabinet, and greenery." />
-        <div class="story-card-content">
-          <div class="meta">
-            <span class="pill"><span class="dot"></span> January 2027</span>
-            <span class="pill">Buyer Story</span>
-          </div>
-          <h2>An Unexpected Hurdle. A Workable Solution.</h2>
-          <p>
-            An unexpected insurance requirement called for a complete home rewire. Through renewed negotiations, the buyers and seller found a solution and kept closing delay to about one week.
-          </p>
-          <a class="btn" href="jan-2027/">Read the story</a>
+        <div class="fineprint">
+          Sotheby’s International Realty® and the Sotheby’s International Realty logo are registered service marks used with permission. Each office is independently owned and operated. Equal Housing Opportunity. If your property is listed with a real estate broker, please disregard. It is not our intention to solicit the offerings of other real estate brokers.
         </div>
-      </article>
+      </footer>
     </div>
   </main>
-
-  <footer>
-    <div>
-      <strong>Alee Douglass</strong> • Broker Associate
-    </div>
-    <div class="fineprint">
-      Sotheby’s International Realty® and the Sotheby’s International Realty logo are registered service marks used with permission. Each office is independently owned and operated. Equal Housing Opportunity. If your property is listed with a real estate broker, please disregard. It is not our intention to solicit the offerings of other real estate brokers.
-    </div>
-  </footer>
 </body>
 </html>
